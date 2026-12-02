@@ -1,6 +1,6 @@
 ## Hi, I'm Saad
 
-I'm a senior iOS engineer and the founder of [Appzay](https://www.appzay.com), a small software studio in Karachi. I've been building apps for about 12 years, mostly iOS, with a lot of backend, cloud and AI work along the way. These days I spend most of my time on voice AI, fintech and AWS.
+I'm a senior software engineer and the founder of [Appzay](https://www.appzay.com), a small software studio in Karachi. I've been building apps for about 12 years, mostly iOS, with a lot of backend, cloud and AI work along the way. These days I spend most of my time on voice AI, fintech and AWS.
 
 ### Things I've worked on
 
